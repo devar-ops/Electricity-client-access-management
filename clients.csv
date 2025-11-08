@@ -1,0 +1,46 @@
+client_id,password,name,address,bill_amount,due_date,meter_id,consumption_kwh,solar_id,company_id,industry_type,company_consumption_kwh
+client201,pass201,Sarah Chen,"101 Maple Way, Anytown",85.5,11/20/2025,MT-201,290,,,,
+client202,pass202,David Lee,"202 Oak Dr, Sometown",150.25,11/22/2025,MT-202,450,SOLAR-202,,,
+client203,pass203,Tech Solutions,"303 Pine St, Anytown",0,N/A,MT-C203,0,,COMP-203,IT,22000
+client204,pass204,Emily White,"404 Birch Rd, Sometown",210,11/19/2025,MT-204,610,SOLAR-204,COMP-204,IT,18000
+client205,pass205,Michael Brown,"505 Cedar Ln, Anytown",112.8,11/25/2025,MT-205,380,,,,
+client206,pass206,Global Textiles,"606 Elm Blvd, Anytown",0,N/A,MT-C206,0,,COMP-206,Textile,55000
+client207,pass207,James Wilson,"707 Spruce Ave, Sometown",95.1,11/23/2025,MT-207,310,,,,
+client208,pass208,Linda Kim,"808 Willow Ct, Anytown",130.45,11/28/2025,MT-208,420,SOLAR-208,,,
+client209,pass209,Manufacturing Inc,"909 Ash Pl, Anytown",0,N/A,MT-C209,0,,COMP-209,Manufacturing,89000
+client210,pass210,Robert Jones,"110 Maple Way, Sometown",45.6,11/21/2025,MT-210,150,,,,
+client211,pass211,Maria Garcia,"211 Oak Dr, Anytown",175,11/20/2025,MT-211,530,SOLAR-211,,,
+client212,pass212,Patricia Miller,"312 Pine St, Sometown",88.9,11/24/2025,MT-212,295,,,,
+client213,pass213,William Davis,"413 Birch Rd, Anytown",205.3,11/26/2025,MT-213,600,SOLAR-213,,,
+client214,pass214,City Logistics,"514 Cedar Ln, Sometown",0,N/A,MT-C214,0,,COMP-214,Textile,31000
+client215,pass215,Richard Moore,"615 Elm Blvd, Anytown",63.7,11/18/2025,MT-215,210,,,,
+client216,pass216,Susan Taylor,"716 Spruce Ave, Sometown",115,11/27/2025,MT-216,390,,,,
+client217,pass217,Joseph Anderson,"817 Willow Ct, Anytown",190.15,11/22/2025,MT-217,580,SOLAR-217,,,
+client218,pass218,Karen Thomas,"918 Ash Pl, Sometown",77.2,11/20/2025,MT-218,250,,,,
+client219,pass219,ByteCorp,"119 Maple Way, Anytown",0,N/A,MT-C219,0,,COMP-219,IT,45000
+client220,pass220,Thomas Jackson,"220 Oak Dr, Sometown",122.5,11/25/2025,MT-220,410,,,,
+client221,pass221,WeaveWorld,"321 Pine St, Anytown",0,N/A,MT-C221,0,,COMP-221,Textile,62000
+client222,pass222,Nancy Martin,"422 Birch Rd, Sometown",99,11/23/2025,MT-222,330,SOLAR-222,,,
+widget223,pass223,SteelMakers,"523 Cedar Ln, Anytown",0,N/A,MT-C223,0,,COMP-223,Manufacturing,120000
+client224,pass224,Christopher Lee,"624 Elm Blvd, Sometown",142.8,11/28/2025,MT-224,480,,,,
+client225,pass225,Lisa Harris,"725 Spruce Ave, Anytown",220.4,11/19/2025,MT-225,650,SOLAR-225,,,
+client226,pass226,Daniel Clark,"826 Willow Ct, Sometown",53.1,11/21/2025,MT-226,180,,,,
+client227,pass227,Betty Lewis,"927 Ash Pl, Anytown",105.7,11/26/2025,MT-227,360,,,,
+client228,pass228,Mark Walker,"128 Maple Way, Sometown",180,11/20/2025,MT-228,550,SOLAR-228,,,
+client229,pass229,InfoTech Global,"229 Oak Dr, Anytown",0,N/A,MT-C229,0,,COMP-229,IT,75000
+client230,pass230,Sandra Hall,"330 Pine St, Sometown",92.3,11/22/2025,MT-230,305,,,,
+client231,pass231,Paul Allen,"431 Birch Rd, Anytown",70,11/27/2025,MT-231,230,,,,
+client232,pass232,Kevin Young,"532 Cedar Ln, Sometown",165.9,11/24/2025,MT-232,510,SOLAR-232,,,
+client233,pass233,Heavy Industries,"633 Elm Blvd, Anytown",0,N/A,MT-C233,0,,COMP-233,Manufacturing,95000
+client234,pass234,Donna King,"734 Spruce Ave, Sometown",110.1,11/18/2025,MT-234,375,,,,
+client235,pass235,George Wright,"835 Willow Ct, Anytown",82,11/28/2025,MT-235,280,SOLAR-235,,,
+client236,pass236,Prime Weavers,"936 Ash Pl, Sometown",0,N/A,MT-C236,0,,COMP-236,Textile,41000
+client237,pass237,Steven Green,"137 Maple Way, Anytown",135,11/25/2025,MT-237,440,,,,
+client238,pass238,Lucy Adams,"238 Oak Dr, Sometown",198.5,11/23/2025,MT-238,590,SOLAR-238,,,
+client239,pass239,Edward Baker,"339 Pine St, Anytown",68.75,11/21/2025,MT-239,225,,,,
+client240,pass240,DataFlow LLC,"440 Birch Rd, Sometown",0,N/A,MT-C240,0,,COMP-240,IT,33000
+Signature241,pass241,GreenCo Solar,"541 Cedar Ln, Anytown",75,11/26/2025,MT-241,250,SOLAR-241,COMP-241,Manufacturing,15000
+client242,pass242,Brian Hill,"642 Elm Blvd, Sometown",102.6,11/19/2025,MT-242,340,,,,
+client243,pass243,Ruth Collins,"743 Spruce Ave, Anytown",148.2,11/24/2025,MT-243,490,SOLAR-243,,,
+client244,pass244,Alpha Steel,"844 Willow Ct, Sometown",0,N/A,MT-C244,0,,COMP-244,Manufacturing,150000
+client245,pass245,Jerry Stewart,"945 Ash Pl, Anytown",80.1,11/27/2025,MT-245,270,,,,
